@@ -159,33 +159,4 @@ NovaVCS was built to:
 
 This project is intended for **learning, experimentation, and interviews**, not as a production replacement for existing tools.
 
----
 
-## Limitations
-
-* No merge conflict resolution
-* No remote synchronization
-* No collaborative features
-
-These are intentionally omitted to keep the core concepts focused and readable.
-
----
-
-## Future Improvements
-
-* Merge strategies
-* Repository versioning
-* Remote sync simulation
-* Commit graph visualization
-* Performance optimizations
-
----
-
-## Author
-
-**Amrutanshu Nanda**
-Interested in backend systems, Python engineering, and learning by building.
-
----
-
- If you found this project useful or interesting, feel free to explore, fork, or extend it.
